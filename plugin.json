@@ -1,0 +1,10 @@
+{
+  "name": "skill-master",
+  "version": "0.1.0",
+  "description": "Manager for your installed skills and tools. Picks the best entry point (skill, slash command, MCP server, or subagent) for a task, keeps a task-grouped registry, and guards your token budget by keeping only a light core enabled.",
+  "author": {
+    "name": "lupusursus"
+  },
+  "license": "MIT",
+  "keywords": ["skills", "plugins", "mcp", "tokens", "router", "registry", "claude-code"]
+}

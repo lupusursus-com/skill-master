@@ -1,0 +1,14 @@
+{
+  "name": "skill-master",
+  "description": "Picks the best skill/command/MCP/subagent for a task and keeps your token budget lean by enabling only a light core.",
+  "owner": {
+    "name": "lupusursus"
+  },
+  "plugins": [
+    {
+      "name": "skill-master",
+      "source": "./",
+      "description": "Manager for installed skills and tools: task-grouped registry, on-demand enabling, token-budget guard."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+# The real registry is generated locally per machine and may name your projects,
+# MCP servers, and paths. NEVER commit it — publish only the .example template.
+SKILLS_REGISTRY.md
+
+# Local/secret files
+*.local.*
+.env
+.env.*
+
+# Collector output dumps
+*.json
+!package.json
+!.claude-plugin/marketplace.json
+!plugin.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+node_modules/
